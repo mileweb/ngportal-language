@@ -2958,7 +2958,7 @@
 	"title.cache.setting.additional.location": "Additional Locations",
 	"tls.certificate.id.2.tooltip": "The 'TLS Certificate' and 'Additional TLS Certificate' must be of different types, i.e. one RSA and one EC.",
 	"tls.certificate.select.default": "Select TLS Certificate",
-	"tls.certificate.select.invalid.certId.comment": "(El certificado ya no existe)",
+	"tls.certificate.select.invalid.certId.comment": "El certificado ya no existe",
 	"tls.certificate.select.loading": "Cargando nombre",
 	"tls.certificate.select.loading.list": "Cargando lista de certificados",
 	"tls.certificate.select.none": "[ninguno]",
