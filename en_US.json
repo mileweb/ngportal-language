@@ -2819,6 +2819,7 @@
 	"task.undeploy.certificate.version.name": "Undeploy certificate ''{certificateName}'' by {userName}",
 	"task.undeploy.property.version.name": "Undeploy property ''{propertyName}'' by {userName}",
 	"task.validate.property.version.name": "Validate version {versionId} of property ''{propertyName}'' by {userName}",
+	"taskListing.column.duration": "Duration",
 	"taskListing.column.finished": "Finished",
 	"taskListing.column.id": "ID",
 	"taskListing.column.name": "Task Name",

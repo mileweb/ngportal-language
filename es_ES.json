@@ -2818,6 +2818,7 @@
 	"task.undeploy.certificate.version.name": "Anular la implementación del certificado ''{certificateName}'' de {userName}",
 	"task.undeploy.property.version.name": "Anular la implementación de la propiedad ''{propertyName}'' de {userName}",
 	"task.validate.property.version.name": "Validar la versión {versionId} de la propiedad ''{propertyName}'' por {userName}",
+	"taskListing.column.duration": "Duración",
 	"taskListing.column.finished": "Finalizado",
 	"taskListing.column.id": "ID",
 	"taskListing.column.name": "Task Name",

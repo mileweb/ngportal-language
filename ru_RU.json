@@ -2820,6 +2820,7 @@
 	"task.undeploy.certificate.version.name": "Отменить развёртывание сертификата «{certificateName}» пользователем {userName}",
 	"task.undeploy.property.version.name": "Отменить развёртывание свойства «{propertyName}» пользователем {userName}",
 	"task.validate.property.version.name": "Проверить версию {versionId} свойства «{propertyName}» пользователем {userName}",
+	"taskListing.column.duration": "Длительность",
 	"taskListing.column.finished": "Завершено",
 	"taskListing.column.id": "ID",
 	"taskListing.column.name": "Имя задачи",
