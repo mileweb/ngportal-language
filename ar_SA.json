@@ -2818,6 +2818,7 @@
 	"task.undeploy.certificate.version.name": "إلغاء نشر الشهادة ''{CertificateName}'' بواسطة {userName}",
 	"task.undeploy.property.version.name": "إلغاء نشر الخاصية ''{propertyName}'' بواسطة {userName}",
 	"task.validate.property.version.name": "التحقق من صحة الإصدار {versionId} للخاصية ''{propertyName}'' بواسطة {userName}",
+	"taskListing.column.duration": "المدة",
 	"taskListing.column.finished": "انتهى",
 	"taskListing.column.id": "ID",
 	"taskListing.column.name": "Task Name",

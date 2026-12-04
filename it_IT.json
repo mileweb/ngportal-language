@@ -2818,6 +2818,7 @@
 	"task.undeploy.certificate.version.name": "Annulla la distribuzione del certificato ''{certificateName}'' di {userName}",
 	"task.undeploy.property.version.name": "Annulla la distribuzione della proprietà ''{propertyName}'' di {userName}",
 	"task.validate.property.version.name": "Convalida la versione {versionId} della proprietà ''{propertyName}'' di {userName}",
+	"taskListing.column.duration": "Durata",
 	"taskListing.column.finished": "Finito",
 	"taskListing.column.id": "ID",
 	"taskListing.column.name": "Task Name",

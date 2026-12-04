@@ -2818,6 +2818,7 @@
 	"task.undeploy.certificate.version.name": "{userName}의 인증서 ''{certificateName}''배포 해제",
 	"task.undeploy.property.version.name": "{userName}의 ''{propertyName}''속성 배포 취소",
 	"task.validate.property.version.name": "{userName}이 ''{propertyName}''속성의 {versionId} 버전을 확인합니다.",
+	"taskListing.column.duration": "소요 시간",
 	"taskListing.column.finished": "완료 시간",
 	"taskListing.column.id": "ID",
 	"taskListing.column.name": "작업 이름 ",

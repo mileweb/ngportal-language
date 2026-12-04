@@ -2818,6 +2818,7 @@
 	"task.undeploy.certificate.version.name": "{userName}による証明書 ''{certificateName}''の展開を解除します",
 	"task.undeploy.property.version.name": "{userName}によるプロパティ ''{propertyName}''のデプロイ解除",
 	"task.validate.property.version.name": "プロパティ ''{propertyName}''のバージョン{versionId}を{userName}で検証します",
+	"taskListing.column.duration": "所要時間",
 	"taskListing.column.finished": "終了した",
 	"taskListing.column.id": "ID",
 	"taskListing.column.name": "タスク名",
