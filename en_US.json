@@ -2645,6 +2645,7 @@
 	"sign.up.check.verify.captcha": "Please verify captcha",
 	"sign.up.federated.email.unverified": "We could not confirm your email address with the provider, so please complete the regular sign-up. A verification email will be sent to you.",
 	"sign.up.federated.error.username.length": "The username must be 6 to 60 characters.",
+	"sign.up.federated.heading": "Sign up with",
 	"sign.up.federated.or": "or sign up with your email",
 	"sign.up.federated.session.expired": "Your Google or GitHub sign-in has expired. Please start again.",
 	"sign.up.federated.sign.up.with": "Sign up with {provider}",

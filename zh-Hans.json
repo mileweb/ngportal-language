@@ -2645,6 +2645,7 @@
 	"sign.up.check.verify.captcha": "请验证图形码",
 	"sign.up.federated.email.unverified": "无法通过身份提供商确认您的邮箱地址，请完成常规注册流程。我们将向您发送验证邮件。",
 	"sign.up.federated.error.username.length": "用户名长度须为 6 到 60 个字符。",
+	"sign.up.federated.heading": "使用以下方式注册",
 	"sign.up.federated.or": "或使用邮箱注册",
 	"sign.up.federated.session.expired": "您的 Google 或 GitHub 登录已过期，请重新开始。",
 	"sign.up.federated.sign.up.with": "使用 {provider} 注册",

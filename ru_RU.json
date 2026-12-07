@@ -2647,6 +2647,7 @@
 	"sign.up.check.verify.captcha": "Пожалуйста, подтвердите капчу",
 	"sign.up.federated.email.unverified": "Не удалось подтвердить ваш адрес электронной почты у провайдера, поэтому завершите обычную регистрацию. Вам будет отправлено письмо для подтверждения.",
 	"sign.up.federated.error.username.length": "Имя пользователя должно содержать от 6 до 60 символов.",
+	"sign.up.federated.heading": "Зарегистрироваться через",
 	"sign.up.federated.or": "или зарегистрируйтесь по электронной почте",
 	"sign.up.federated.session.expired": "Срок действия входа через Google или GitHub истёк. Начните заново.",
 	"sign.up.federated.sign.up.with": "Зарегистрироваться через {provider}",
