@@ -3069,6 +3069,8 @@
 	"validation.error.invalid.upstream.name": "使用できるのは、文字、数字、および次の3つの特殊文字：.-_のみです。",
 	"validation.error.missing.beian.content.type": "Beianのコンテンツタイプを選択してください。",
 	"validation.error.name.too.long": "名前は最大128文字です。",
+	"validation.error.name.too.long.64": "Name cannot exceed 64 characters.",
+	"validation.error.name.invalid.characters": "Allows only letters, numbers, spaces, dots, hyphens, and underscores.",
 	"validation.error.not.integer": "帯域幅の値は正の整数でなければなりません。",
 	"validation.error.password.invalid": "10文字以上で、大文字、小文字、数字、'$!@#'などの特殊文字を含める必要があります。",
 	"validation.error.regions.not.match": "削除したばかりのサーバーリージョンは現在、クライアントリージョンルールで使用されています。これらのサーバー地域を削除するには、最初に他のサーバー地域を使用するようにクライアント地域ルールを変更してください。",
