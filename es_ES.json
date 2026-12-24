@@ -3057,6 +3057,8 @@
 	"validation.error.invalid.upstream.name": "Solo se permiten letras, números y estos 3 caracteres especiales:.-_.",
 	"validation.error.missing.beian.content.type": "Elija un tipo de contenido de Beian.",
 	"validation.error.name.too.long": "The name can be up to 128 characters.",
+	"validation.error.name.too.long.64": "Name cannot exceed 64 characters.",
+	"validation.error.name.invalid.characters": "Allows only letters, numbers, spaces, dots, hyphens, and underscores.",
 	"validation.error.not.integer": "The bandwidth value must be a positive whole number.",
 	"validation.error.password.invalid": "Debe tener al menos 10 caracteres e incluir mayúsculas, minúsculas, números y caracteres especiales como '$!@#'.",
 	"validation.error.regions.not.match": "Some server regions you just removed are currently used by a client region rule. To delete those server regions, please modify the client region rule to use other server regions first.",

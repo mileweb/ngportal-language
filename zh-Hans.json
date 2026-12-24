@@ -3090,6 +3090,8 @@
 	"validation.error.invalid.upstream.name": "仅允许使用字母，数字和这3个特殊字符：.-_ ",
 	"validation.error.missing.beian.content.type": "请选择域名的服务内容",
 	"validation.error.name.too.long": "名称最多可包含 128 个字符",
+	"validation.error.name.too.long.64": "名称不能超过 64 个字符。",
+	"validation.error.name.invalid.characters": "仅支持各语言文字、数字、空格、点、短横线和下划线。",
 	"validation.error.not.integer": "带宽值必须是正整数",
 	"validation.error.password.invalid": "密码必须至少包含 10 个字符，包括大写字母、小写字母、数字和特殊字符，例如 '$!@#'",
 	"validation.error.regions.not.match": "您移除的某些服务器区域当前正由访客分区规则使用。要删除这些服务器区域，请先修改访客分区规则使用其他服务器区域。",
