@@ -2678,7 +2678,7 @@
 	"sign.up.page.federated.title.no.account": "为 {email} 创建您的 {product_name} 账号",
 	"sign.up.page.have.account": "已有账号？",
 	"sign.up.page.log.in": "登录",
-	"sign.up.page.methods.hint": "您的姓名和邮箱将用于创建账号。",
+	"sign.up.page.methods.hint": "您的姓名和邮箱将用于创建账号。在您提交下一页的表单之前，不会创建任何内容。",
 	"sign.up.page.methods.or": "或",
 	"sign.up.page.optional": "（可选）",
 	"sign.up.page.subtitle": "无需费用、无需承诺、无需信用卡，随时可以升级。",
