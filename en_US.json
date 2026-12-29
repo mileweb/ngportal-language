@@ -2678,7 +2678,7 @@
 	"sign.up.page.federated.title.no.account": "Create your {product_name} account for {email}",
 	"sign.up.page.have.account": "Already have an account?",
 	"sign.up.page.log.in": "Sign in",
-	"sign.up.page.methods.hint": "Your name and email will be used to set up your account.",
+	"sign.up.page.methods.hint": "Your name and email will be used to set up your account. Nothing is created until you submit the next form.",
 	"sign.up.page.methods.or": "or",
 	"sign.up.page.optional": "(optional)",
 	"sign.up.page.subtitle": "No cost, no commitment, no credit card. Upgrade whenever you're ready.",
