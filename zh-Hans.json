@@ -3000,6 +3000,7 @@
 	"tls.certificate.select.loading": "正在加载名称",
 	"tls.certificate.select.loading.list": "正在加载证书列表",
 	"tls.certificate.select.none": "[无]",
+	"tls.certificate.select.none.https.disabled": "[无]（HTTPS 已禁用）",
 	"tls.select.default": "选择TLS版本",
 	"tls.version.1.0": "TLS 1.0",
 	"tls.version.1.1": "TLS 1.1",

@@ -3000,6 +3000,7 @@
 	"tls.certificate.select.loading": "Loading name",
 	"tls.certificate.select.loading.list": "Loading certificate list",
 	"tls.certificate.select.none": "[none]",
+	"tls.certificate.select.none.https.disabled": "[none] (HTTPS is disabled)",
 	"tls.select.default": "Select TLS Version",
 	"tls.version.1.0": "TLS 1.0",
 	"tls.version.1.1": "TLS 1.1",

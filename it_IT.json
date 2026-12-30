@@ -2968,6 +2968,7 @@
 	"tls.certificate.select.loading": "Caricamento nome",
 	"tls.certificate.select.loading.list": "Caricamento elenco certificati",
 	"tls.certificate.select.none": "[nessuna]",
+	"tls.certificate.select.none.https.disabled": "[nessuno] (HTTPS è disabilitato)",
 	"tls.select.default": "Select TLS Version",
 	"tls.version.1.0": "TLS 1.0",
 	"tls.version.1.1": "TLS 1.1",

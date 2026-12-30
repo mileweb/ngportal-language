@@ -2980,6 +2980,7 @@
 	"tls.certificate.select.loading": "名前を読み込んでいます",
 	"tls.certificate.select.loading.list": "証明書リストを読み込んでいます",
 	"tls.certificate.select.none": "[無し]",
+	"tls.certificate.select.none.https.disabled": "[無し]（HTTPS は無効です）",
 	"tls.select.default": "TLSバージョンを選択",
 	"tls.version.1.0": "TLS 1.0",
 	"tls.version.1.1": "TLS 1.1",

@@ -2982,6 +2982,7 @@
 	"tls.certificate.select.loading": "Загрузка имени",
 	"tls.certificate.select.loading.list": "Загрузка списка сертификатов",
 	"tls.certificate.select.none": "[не выбрано]",
+	"tls.certificate.select.none.https.disabled": "[не выбрано] (HTTPS отключен)",
 	"tls.select.default": "Выберите версию TLS",
 	"tls.version.1.0": "TLS 1.0",
 	"tls.version.1.1": "TLS 1.1",

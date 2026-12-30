@@ -2968,6 +2968,7 @@
 	"tls.certificate.select.loading": "Cargando nombre",
 	"tls.certificate.select.loading.list": "Cargando lista de certificados",
 	"tls.certificate.select.none": "[ninguno]",
+	"tls.certificate.select.none.https.disabled": "[ninguno] (HTTPS está deshabilitado)",
 	"tls.select.default": "Select TLS Version",
 	"tls.version.1.0": "TLS 1.0",
 	"tls.version.1.1": "TLS 1.1",

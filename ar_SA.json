@@ -2968,6 +2968,7 @@
 	"tls.certificate.select.loading": "اسم التحميل",
 	"tls.certificate.select.loading.list": "تحميل قائمة الشهادات",
 	"tls.certificate.select.none": "[لا أحد]",
+	"tls.certificate.select.none.https.disabled": "[لا يوجد] (HTTPS معطّل)",
 	"tls.select.default": "Select TLS Version",
 	"tls.version.1.0": "TLS 1.0",
 	"tls.version.1.1": "TLS 1.1",
