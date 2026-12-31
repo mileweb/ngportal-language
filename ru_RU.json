@@ -1492,6 +1492,7 @@
 	"newsletter.agreed.cdnetworks": "Я хочу подписаться на еженедельную рассылку и новости от CDNetworks.",
 	"newsletter.agreed.quantil": "Я хочу подписаться на еженедельную рассылку и новости от Quantil.",
 	"notification.empty": "[нет содержимого]",
+	"notification.list.empty": "Уведомления не найдены",
 	"notification.loading": "Загрузка",
 	"notification.title": "Уведомления",
 	"origin.auto.detect.popup.msg": "Мы определили «{ip}» как ваш источник. Хотели бы вы использовать его в качестве исходного сервера? Примечание: это заменит первую запись сервера.",

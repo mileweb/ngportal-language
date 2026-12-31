@@ -1490,6 +1490,7 @@
 	"newsletter.agreed.cdnetworks": "我想订阅 CDNetworks 的每周摘要和新闻通讯。",
 	"newsletter.agreed.quantil": "我想订阅 Quantil 的每周摘要和新闻通讯。",
 	"notification.empty": "[无内容]",
+	"notification.list.empty": "未找到通知",
 	"notification.loading": "加载中",
 	"notification.title": "通知",
 	"origin.auto.detect.popup.msg": "已检测到''{ip}''为您的服务器IP。您想将其用作源站服务器吗？注意：这将替换第一个服务器条目。",

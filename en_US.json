@@ -1490,6 +1490,7 @@
 	"newsletter.agreed.cdnetworks": "I would like to sign up for CDNetworks' weekly digest and newsletter.",
 	"newsletter.agreed.quantil": "I would like to sign up for Quantil's weekly digest and newsletter.",
 	"notification.empty": "[no content]",
+	"notification.list.empty": "No notifications found",
 	"notification.loading": "Loading",
 	"notification.title": "Notifications",
 	"origin.auto.detect.popup.msg": "We have detected ''{ip}'' as your origin. Would you like to use it as the origin server? Note: this will replace the first server entry.",
