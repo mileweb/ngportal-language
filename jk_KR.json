@@ -2369,6 +2369,7 @@
 	"reportQuery.page.queryReport": "보고서 생성 ",
 	"reportQuery.page.reportDate.last.1.hour": "지난 1시간",
 	"reportQuery.page.reportDate.last.month": "월",
+	"reportQuery.page.reportDate.refresh": "새로 고침",
 	"reportQuery.page.reportInterval": "보고서 간격 ",
 	"reportQuery.page.reportInterval.5min": "5 분",
 	"reportQuery.page.reportInterval.daily": "1 일",

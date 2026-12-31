@@ -2371,6 +2371,7 @@
 	"reportQuery.page.queryReport": "Сгенерировать отчёт",
 	"reportQuery.page.reportDate.last.1.hour": "Последний 1 час",
 	"reportQuery.page.reportDate.last.month": "Месяц",
+	"reportQuery.page.reportDate.refresh": "Обновить",
 	"reportQuery.page.reportInterval": "Интервал отчёта",
 	"reportQuery.page.reportInterval.5min": "5 минут",
 	"reportQuery.page.reportInterval.daily": "1 день",

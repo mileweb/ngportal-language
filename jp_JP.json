@@ -2369,6 +2369,7 @@
 	"reportQuery.page.queryReport": "レポートの生成",
 	"reportQuery.page.reportDate.last.1.hour": "過去1時間",
 	"reportQuery.page.reportDate.last.month": "月",
+	"reportQuery.page.reportDate.refresh": "更新",
 	"reportQuery.page.reportInterval": "レポート間隔",
 	"reportQuery.page.reportInterval.5min": "5分",
 	"reportQuery.page.reportInterval.daily": "1日",
